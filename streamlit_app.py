@@ -1,7 +1,7 @@
 import streamlit as st
 from pathlib import Path
 
-ORDNER = Path(__file__).parent / "Datein"
+ORDNER = Path(__file__).parent / "Dateien"
 
 st.title("📚 Projektunterlagen")
 
